@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_partner_form_pl_partners" model="ir.ui.view">
+        <field name="name">xpt_pl_partners.res.partner.form</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+
+            <!-- REGON and KRS alongside VAT in the right column group -->
+            <xpath expr="//field[@name='vat']" position="after">
+                <field name="xpedyt_regon" string="REGON" invisible="not is_company"/>
+                <field name="xpedyt_krs" string="KRS" invisible="not is_company"/>
+            </xpath>
+
+            <!-- PL Verification tab — inserted before the Notes tab -->
+            <xpath expr="//notebook/page[@name='internal_notes']" position="before">
+                <page string="PL Verification" name="pl_verification" invisible="not is_company">
+
+                    <!-- Hidden helper — needed for VIES button and group visibility -->
+                    <field name="xpedyt_is_eu_country" invisible="1"/>
+
+                    <!-- Action buttons -->
+                    <div class="d-flex gap-2 flex-wrap mb-3">
+                        <button
+                            name="action_fetch_gus_data"
+                            type="object"
+                            string="Fetch from GUS"
+                            class="btn-secondary"/>
+                        <button
+                            name="action_fetch_ceidg_data"
+                            type="object"
+                            string="Fetch from CEIDG"
+                            class="btn-secondary"/>
+                        <button
+                            name="action_check_whitelist"
+                            type="object"
+                            string="Check VAT Whitelist"
+                            class="btn-secondary"/>
+                        <button
+                            name="action_check_vies"
+                            type="object"
+                            string="Check VIES"
+                            class="btn-secondary"
+                            invisible="not xpedyt_is_eu_country"/>
+                    </div>
+
+                    <group col="2">
+
+                        <group string="GUS BIR1" name="pl_gus">
+                            <field
+                                name="xpedyt_gus_status"
+                                string="Status"
+                                widget="badge"
+                                readonly="1"/>
+                            <field
+                                name="xpedyt_gus_check_date"
+                                string="Last check"
+                                readonly="1"/>
+                        </group>
+
+                        <group string="CEIDG" name="pl_ceidg">
+                            <field
+                                name="xpedyt_ceidg_status"
+                                string="Status"
+                                widget="badge"
+                                readonly="1"/>
+                            <field
+                                name="xpedyt_ceidg_check_date"
+                                string="Last check"
+                                readonly="1"/>
+                        </group>
+
+                        <group string="VAT Whitelist (Biała Lista)" name="pl_whitelist">
+                            <field
+                                name="xpedyt_whitelist_status"
+                                string="Status"
+                                widget="badge"
+                                readonly="1"/>
+                            <field
+                                name="xpedyt_whitelist_check_date"
+                                string="Last check"
+                                readonly="1"/>
+                            <field
+                                name="xpedyt_whitelist_accounts"
+                                string="Bank accounts"
+                                readonly="1"
+                                invisible="not xpedyt_whitelist_accounts"/>
+                        </group>
+
+                        <group string="VIES EU" name="pl_vies" invisible="not xpedyt_is_eu_country">
+                            <field
+                                name="xpedyt_vies_status"
+                                string="Status"
+                                widget="badge"
+                                readonly="1"/>
+                            <field
+                                name="xpedyt_vies_check_date"
+                                string="Last check"
+                                readonly="1"/>
+                        </group>
+
+                    </group>
+                </page>
+            </xpath>
+
+        </field>
+    </record>
+
+    <record id="view_partner_search_pl_partners" model="ir.ui.view">
+        <field name="name">xpt_pl_partners.res.partner.search</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_res_partner_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='type_company']" position="after">
+                <separator/>
+                <filter string="Whitelist: Active" name="pl_whitelist_active"
+                        domain="[('is_company', '=', True), ('xpedyt_whitelist_status', '=', 'active')]"/>
+                <filter string="Whitelist: Inactive / Not found" name="pl_whitelist_inactive"
+                        domain="[('is_company', '=', True), ('xpedyt_whitelist_status', 'in', ['inactive', 'not_found'])]"/>
+                <filter string="Whitelist: Error / Not checked" name="pl_whitelist_unchecked"
+                        domain="[('is_company', '=', True), ('xpedyt_whitelist_status', 'in', ['error', 'unchecked'])]"/>
+                <separator/>
+                <filter string="VIES: Valid" name="pl_vies_valid"
+                        domain="[('is_company', '=', True), ('xpedyt_vies_status', '=', 'valid')]"/>
+                <filter string="VIES: Invalid" name="pl_vies_invalid"
+                        domain="[('is_company', '=', True), ('xpedyt_vies_status', '=', 'invalid')]"/>
+                <filter string="VIES: Error / Not checked" name="pl_vies_unchecked"
+                        domain="[('is_company', '=', True), ('xpedyt_vies_status', 'in', ['error', 'unchecked'])]"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_partner_list_pl_partners" model="ir.ui.view">
+        <field name="name">xpt_pl_partners.res.partner.list</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='vat']" position="after">
+                <field
+                    name="xpedyt_whitelist_status"
+                    string="Whitelist"
+                    widget="badge"
+                    optional="show"
+                    readonly="1"/>
+                <field
+                    name="xpedyt_vies_status"
+                    string="VIES"
+                    widget="badge"
+                    optional="show"
+                    readonly="1"/>
+                <field
+                    name="xpedyt_ceidg_status"
+                    string="CEIDG"
+                    widget="badge"
+                    optional="hide"
+                    readonly="1"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

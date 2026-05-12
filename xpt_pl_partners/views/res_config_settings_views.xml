@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_pl_partners" model="ir.ui.view">
+        <field name="name">xpt_pl_partners.res.config.settings.form</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app string="PL Partners" name="xpt_pl_partners">
+                    <block title="GUS BIR1 API">
+                        <setting string="API Key" help="Your GUS BIR1 API key from stat.gov.pl">
+                            <field name="xpt_pl_partners_gus_api_key"/>
+                        </setting>
+                        <setting
+                            string="Sandbox Mode"
+                            help="Use the GUS sandbox API key for testing (abcde12345abcde12345)">
+                            <field name="xpt_pl_partners_gus_sandbox_mode"/>
+                        </setting>
+                    </block>
+                    <block title="CEIDG API">
+                        <setting string="API Token" help="Your CEIDG API token from api.biznes.gov.pl">
+                            <field name="xpt_pl_partners_ceidg_api_key"/>
+                        </setting>
+                    </block>
+                    <block title="Partner Re-verification">
+                        <setting
+                            string="Re-check Interval"
+                            help="How often the cron automatically re-checks VAT Whitelist and VIES for all partners">
+                            <field name="xpt_pl_partners_recheck_interval"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>

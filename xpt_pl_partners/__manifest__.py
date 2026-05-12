@@ -1,0 +1,23 @@
+{
+    "name": "Polish Partner Verification",
+    "version": "19.0.1.0.0",
+    "summary": "GUS BIR1, CEIDG, MF VAT Whitelist, and VIES verification on the partner form",
+    "author": "Xpedyt",
+    "website": "https://xpedyt.com",
+    "license": "LGPL-3",
+    "price": 0.0,
+    "currency": "EUR",
+    "category": "Tools",
+    "depends": ["base", "mail"],
+    "data": [
+        "security/ir.model.access.csv",
+        "data/ir_config_parameter.xml",
+        "data/ir_cron.xml",
+        "views/res_partner_views.xml",
+        "views/res_config_settings_views.xml",
+    ],
+    "images": ["static/description/banner.png"],
+    "installable": True,
+    "auto_install": False,
+    "application": False,
+}

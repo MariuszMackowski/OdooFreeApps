@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="param_gus_api_key" model="ir.config_parameter">
+            <field name="key">xpt_pl_partners.gus_api_key</field>
+            <field name="value"></field>
+        </record>
+        <record id="param_gus_sandbox_mode" model="ir.config_parameter">
+            <field name="key">xpt_pl_partners.gus_sandbox_mode</field>
+            <field name="value">False</field>
+        </record>
+        <record id="param_ceidg_api_key" model="ir.config_parameter">
+            <field name="key">xpt_pl_partners.ceidg_api_key</field>
+            <field name="value"></field>
+        </record>
+    </data>
+</odoo>

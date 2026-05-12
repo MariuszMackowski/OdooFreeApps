@@ -1,0 +1,622 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* xpt_pl_partners
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e-20260504\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-09 18:33+0000\n"
+"PO-Revision-Date: 2026-05-09 18:33+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "%d bank account(s) registered on the whitelist."
+msgstr "%d rachunek/rachunków zarejestrowanych na białej liście."
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.res_config_settings_view_form_pl_partners
+msgid "API Key"
+msgstr "Klucz API"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.res_config_settings_view_form_pl_partners
+msgid "API Token"
+msgstr "Token API"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_ceidg_status__active
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_whitelist_status__active
+msgid "Active"
+msgstr "Aktywny"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "Active VAT taxpayer"
+msgstr "Aktywny podatnik VAT"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "Bank accounts"
+msgstr "Rachunki bankowe"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,help:xpt_pl_partners.field_res_partner__xpedyt_whitelist_accounts
+#: model:ir.model.fields,help:xpt_pl_partners.field_res_users__xpedyt_whitelist_accounts
+msgid "Bank accounts registered with the MF VAT whitelist (one per line)."
+msgstr ""
+"Rachunki bankowe zarejestrowane na białej liście VAT MF (jeden na linię)."
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "Bank accounts: %d registered"
+msgstr "Rachunki bankowe: %d zarejestrowanych"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_list_pl_partners
+msgid "CEIDG"
+msgstr "CEIDG"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.res_config_settings_view_form_pl_partners
+msgid "CEIDG API"
+msgstr "CEIDG API"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_config_settings__xpt_pl_partners_ceidg_api_key
+msgid "CEIDG API Token"
+msgstr "Token API CEIDG"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid ""
+"CEIDG API token is not configured. Go to Settings → Technical → PL Partners."
+msgstr ""
+"Token API CEIDG nie jest skonfigurowany. Przejdź do Ustawienia → Techniczne "
+"→ PL Partners."
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "CEIDG Data Fetched"
+msgstr "Dane CEIDG pobrane"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__xpedyt_ceidg_check_date
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_users__xpedyt_ceidg_check_date
+msgid "CEIDG Last Check"
+msgstr "Ostatnia weryfikacja CEIDG"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__xpedyt_ceidg_status
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_users__xpedyt_ceidg_status
+msgid "CEIDG Status"
+msgstr "Status CEIDG"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "CEIDG data fetched"
+msgstr "Dane CEIDG pobrane"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "CEIDG lookup — Not found"
+msgstr "Wyszukiwanie CEIDG — Nie znaleziono"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "Check VAT Whitelist"
+msgstr "Sprawdź białą listę VAT"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "Check VIES"
+msgstr "Sprawdź VIES"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "Checked: %s"
+msgstr "Sprawdzono: %s"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_ceidg_status__closed
+msgid "Closed"
+msgstr "Wykreślony"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "Company data has been updated successfully."
+msgstr "Dane firmy zostały pomyślnie zaktualizowane."
+
+#. module: xpt_pl_partners
+#: model:ir.model,name:xpt_pl_partners.model_res_config_settings
+msgid "Config Settings"
+msgstr "Konfiguracja ustawień"
+
+#. module: xpt_pl_partners
+#: model:ir.model,name:xpt_pl_partners.model_res_partner
+msgid "Contact"
+msgstr "Kontakt"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_config_settings__xpt_pl_partners_recheck_interval__daily
+msgid "Daily"
+msgstr "Codziennie"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_config_settings__xpt_pl_partners_recheck_interval__none
+msgid "Disabled"
+msgstr "Wyłączony"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nazwa wyświetlana"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_ceidg_status__error
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_vies_status__error
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_whitelist_status__error
+msgid "Error"
+msgstr "Błąd"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "Error: %s"
+msgstr "Błąd: %s"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "Fetch from CEIDG"
+msgstr "Pobierz z CEIDG"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "Fetch from GUS"
+msgstr "Pobierz z GUS"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_gus_status__found
+msgid "Found"
+msgstr "Znaleziono"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_config_settings__xpt_pl_partners_gus_api_key
+msgid "GUS API Key"
+msgstr "Klucz API GUS"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid ""
+"GUS API key is not configured. Go to Settings → Technical → PL Partners."
+msgstr ""
+"Klucz API GUS nie jest skonfigurowany. Przejdź do Ustawienia → Techniczne → "
+"PL Partners."
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "GUS BIR1"
+msgstr "GUS BIR1"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.res_config_settings_view_form_pl_partners
+msgid "GUS BIR1 API"
+msgstr "GUS BIR1 API"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "GUS Data Fetched"
+msgstr "Dane GUS pobrane"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__xpedyt_gus_check_date
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_users__xpedyt_gus_check_date
+msgid "GUS Last Check"
+msgstr "Ostatnia weryfikacja GUS"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__xpedyt_gus_status
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_users__xpedyt_gus_status
+msgid "GUS Status"
+msgstr "Status GUS"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "GUS data fetched"
+msgstr "Dane GUS pobrane"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.res_config_settings_view_form_pl_partners
+msgid ""
+"How often the cron automatically re-checks VAT Whitelist and VIES for all "
+"partners"
+msgstr ""
+"Jak często cron automatycznie weryfikuje białą listę VAT i VIES dla "
+"wszystkich kontrahentów"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_config_settings__id
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__id
+msgid "ID"
+msgstr ""
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_whitelist_status__inactive
+msgid "Inactive"
+msgstr "Nieaktywny"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_vies_status__invalid
+msgid "Invalid"
+msgstr "Nieprawidłowy"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__xpedyt_is_eu_country
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_users__xpedyt_is_eu_country
+msgid "Is EU Country"
+msgstr "Kraj UE"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__xpedyt_krs
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_users__xpedyt_krs
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "KRS"
+msgstr ""
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "Last check"
+msgstr "Ostatnia weryfikacja"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_config_settings__xpt_pl_partners_recheck_interval__monthly
+msgid "Monthly"
+msgstr "Miesięcznie"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "NIP checksum is invalid."
+msgstr "Suma kontrolna NIP jest nieprawidłowa."
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "NIP must be exactly 10 digits."
+msgstr "NIP musi składać się z dokładnie 10 cyfr."
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "Name: %s"
+msgstr "Nazwa: %s"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_ceidg_status__unchecked
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_gus_status__unchecked
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_vies_status__unchecked
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_whitelist_status__unchecked
+msgid "Not checked"
+msgstr "Nie sprawdzono"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_ceidg_status__not_found
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_whitelist_status__not_found
+msgid "Not found"
+msgstr "Nie znaleziono"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "Not found / Inactive VAT taxpayer"
+msgstr "Nie znaleziono / Nieaktywny podatnik VAT"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "Not found in CEIDG"
+msgstr "Nie znaleziono w CEIDG"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.res_config_settings_view_form_pl_partners
+msgid "PL Partners"
+msgstr "PL Partners"
+
+#. module: xpt_pl_partners
+#: model:ir.actions.server,name:xpt_pl_partners.cron_recheck_partners_ir_actions_server
+msgid "PL Partners: Re-check Whitelist and VIES"
+msgstr "PL Partners: Ponowna weryfikacja białej listy i VIES"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "PL Verification"
+msgstr "Weryfikacja PL"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_config_settings__xpt_pl_partners_recheck_interval
+msgid "Partner Re-check Interval"
+msgstr "Interwał ponownej weryfikacji kontrahentów"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.res_config_settings_view_form_pl_partners
+msgid "Partner Re-verification"
+msgstr "Ponowna weryfikacja kontrahentów"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "Please enter a VAT number first."
+msgstr "Najpierw wprowadź numer VAT."
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "Please enter a VAT/NIP number first."
+msgstr "Najpierw wprowadź numer VAT/NIP."
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "Please set the partner country first."
+msgstr "Najpierw ustaw kraj kontrahenta."
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__xpedyt_regon
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_users__xpedyt_regon
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "REGON"
+msgstr ""
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "REGON: %s"
+msgstr "REGON: %s"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.res_config_settings_view_form_pl_partners
+msgid "Re-check Interval"
+msgstr "Interwał ponownej weryfikacji"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_config_settings__xpt_pl_partners_gus_sandbox_mode
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.res_config_settings_view_form_pl_partners
+msgid "Sandbox Mode"
+msgstr "Tryb testowy"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "Status"
+msgstr "Status"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "Status: %s"
+msgstr "Status: %s"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_ceidg_status__suspended
+msgid "Suspended"
+msgstr "Zawieszony"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "This NIP was not found in the CEIDG registry."
+msgstr "Ten NIP nie został znaleziony w rejestrze CEIDG."
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "This NIP was not found or is not an active VAT taxpayer."
+msgstr "Ten NIP nie został znaleziony lub nie jest aktywnym podatnikiem VAT."
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.res_config_settings_view_form_pl_partners
+msgid "Use the GUS sandbox API key for testing (abcde12345abcde12345)"
+msgstr "Użyj klucza API GUS sandbox do testowania (abcde12345abcde12345)"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "VAT Whitelist (Biała Lista)"
+msgstr "Biała Lista VAT"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__xpedyt_whitelist_status
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_users__xpedyt_whitelist_status
+msgid "VAT Whitelist Status"
+msgstr "Status białej listy VAT"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "VAT Whitelist auto-check failed"
+msgstr "Automatyczna weryfikacja białej listy VAT nie powiodła się"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "VAT Whitelist checked — %s"
+msgstr "Biała lista VAT sprawdzona — %s"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "VAT Whitelist checked — Active"
+msgstr "Biała lista VAT sprawdzona — Aktywny"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "VAT Whitelist checked — Not found"
+msgstr "Biała lista VAT sprawdzona — Nie znaleziono"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "VAT number %s is %s in VIES."
+msgstr "Numer VAT %s jest %s w systemie VIES."
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_list_pl_partners
+msgid "VIES"
+msgstr "VIES"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_form_pl_partners
+msgid "VIES EU"
+msgstr "VIES UE"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__xpedyt_vies_check_date
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_users__xpedyt_vies_check_date
+msgid "VIES Last Check"
+msgstr "Ostatnia weryfikacja VIES"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__xpedyt_vies_status
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_users__xpedyt_vies_status
+msgid "VIES Status"
+msgstr "Status VIES"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "VIES auto-check failed"
+msgstr "Automatyczna weryfikacja VIES nie powiodła się"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "VIES checked — %s"
+msgstr "VIES sprawdzony — %s"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "VIES: %s"
+msgstr "VIES: %s"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_search_pl_partners
+msgid "VIES: Error / Not checked"
+msgstr "VIES: Błąd / Nie sprawdzono"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_search_pl_partners
+msgid "VIES: Invalid"
+msgstr "VIES: Nieprawidłowy"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_search_pl_partners
+msgid "VIES: Valid"
+msgstr "VIES: Prawidłowy"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_partner__xpedyt_vies_status__valid
+msgid "Valid"
+msgstr "Prawidłowy"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "WARNING: %d account(s) in Odoo are NOT on the whitelist."
+msgstr "OSTRZEŻENIE: %d rachunek/rachunków w Odoo NIE znajduje się na białej liście."
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "WARNING: The following bank accounts in Odoo are NOT on the whitelist:"
+msgstr ""
+"OSTRZEŻENIE: Następujące rachunki bankowe w Odoo NIE znajdują się na białej "
+"liście:"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields.selection,name:xpt_pl_partners.selection__res_config_settings__xpt_pl_partners_recheck_interval__weekly
+msgid "Weekly"
+msgstr "Tygodniowo"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_list_pl_partners
+msgid "Whitelist"
+msgstr "Biała lista"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__xpedyt_whitelist_accounts
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_users__xpedyt_whitelist_accounts
+msgid "Whitelist Bank Accounts"
+msgstr "Rachunki bankowe na białej liście"
+
+#. module: xpt_pl_partners
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_partner__xpedyt_whitelist_check_date
+#: model:ir.model.fields,field_description:xpt_pl_partners.field_res_users__xpedyt_whitelist_check_date
+msgid "Whitelist Last Check"
+msgstr "Ostatnia weryfikacja białej listy"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_search_pl_partners
+msgid "Whitelist: Active"
+msgstr "Biała lista: Aktywny"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_search_pl_partners
+msgid "Whitelist: Error / Not checked"
+msgstr "Biała lista: Błąd / Nie sprawdzono"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.view_partner_search_pl_partners
+msgid "Whitelist: Inactive / Not found"
+msgstr "Biała lista: Nieaktywny / Nie znaleziono"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.res_config_settings_view_form_pl_partners
+msgid "Your CEIDG API token from api.biznes.gov.pl"
+msgstr "Twój token API CEIDG z api.biznes.gov.pl"
+
+#. module: xpt_pl_partners
+#: model_terms:ir.ui.view,arch_db:xpt_pl_partners.res_config_settings_view_form_pl_partners
+msgid "Your GUS BIR1 API key from stat.gov.pl"
+msgstr "Twój klucz API GUS BIR1 ze stat.gov.pl"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "[Auto-check] VAT Whitelist: %s → %s"
+msgstr "[Auto-weryfikacja] Biała lista VAT: %s → %s"
+
+#. module: xpt_pl_partners
+#. odoo-python
+#: code:addons/xpt_pl_partners/models/res_partner.py:0
+msgid "[Auto-check] VIES: %s → %s"
+msgstr "[Auto-weryfikacja] VIES: %s → %s"

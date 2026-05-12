@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8"/>
+</head>
+<body>
+
+<!-- ============================================================
+     HERO (PL)
+     ============================================================ -->
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan" style="color:#1565C0;">Weryfikacja polskich kontrahentów</h2>
+        <h3 class="oe_slogan">
+            GUS BIR1, CEIDG, Biała Lista MF i VIES — weryfikacja wprost z Odoo,
+            status widoczny już na liście kontrahentów.
+        </h3>
+        <div class="oe_span12" style="text-align:center; padding: 16px 0;">
+            <p style="font-size:16px; max-width:700px; margin:0 auto;">
+                Uzupełniaj dane firm z oficjalnych polskich rejestrów i weryfikuj status podatnika VAT
+                jednym kliknięciem — bez opuszczania karty kontrahenta w Odoo.
+                Statusy Białej Listy i VIES widoczne są od razu na liście, z możliwością
+                szybkiego filtrowania po wyniku weryfikacji.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FEATURE 1 — GUS BIR1 (PL)
+     ============================================================ -->
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">GUS BIR1 — uzupełnianie danych z rejestru</h2>
+        <div class="oe_span6">
+            <p class="oe_mt32" style="font-size:15px;">
+                Wpisz NIP i kliknij <strong>Pobierz z GUS</strong>.
+                Moduł odpytuje interfejs API GUS BIR1 i automatycznie uzupełnia:
+            </p>
+            <ul style="font-size:15px; line-height:1.8;">
+                <li>Nazwa firmy</li>
+                <li>Ulica, miasto i kod pocztowy</li>
+                <li>REGON</li>
+                <li>Numer NIP (znormalizowany z odpowiedzi GUS)</li>
+                <li>Kraj (automatycznie ustawiany na Polskę)</li>
+                <li>Data ostatniego sprawdzenia GUS</li>
+            </ul>
+            <p style="font-size:14px; opacity:0.7;">
+                Obsługiwane tryby: produkcyjny i testowy (sandbox).
+                Klucz API GUS konfiguruje się w <em>Ustawienia → Techniczne → PL Partners</em>.
+            </p>
+        </div>
+        <div class="oe_span6">
+            <div style="background:#E3F2FD; border-radius:12px; padding:32px; text-align:center;">
+                <div style="font-size:64px;">🏛️</div>
+                <p style="color:#1565C0; font-weight:bold; margin-top:12px;">
+                    GUS — Główny Urząd Statystyczny
+                </p>
+                <p style="color:#555; font-size:13px;">NIP → nazwa, adres, REGON, kraj</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FEATURE 2 — CEIDG (PL)
+     ============================================================ -->
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">CEIDG — dane jednoosobowych działalności</h2>
+        <div class="oe_span6">
+            <div style="background:#E0F2F1; border-radius:12px; padding:32px; text-align:center;">
+                <div style="font-size:64px;">🏪</div>
+                <p style="color:#00695C; font-weight:bold; margin-top:12px;">
+                    CEIDG — Centralna Ewidencja Działalności Gospodarczej
+                </p>
+                <p style="color:#555; font-size:13px;">NIP → dane JDG: firma, adres, status, REGON</p>
+            </div>
+        </div>
+        <div class="oe_span6">
+            <p class="oe_mt32" style="font-size:15px;">
+                Dla kontrahentów prowadzących jednoosobową działalność gospodarczą kliknij
+                <strong>Pobierz z CEIDG</strong>:
+            </p>
+            <ul style="font-size:15px; line-height:1.8;">
+                <li>Nazwa handlowa lub imię i nazwisko</li>
+                <li>Adres działalności</li>
+                <li>Numer REGON</li>
+                <li>Status: Aktywny / Zawieszony / Wykreślony</li>
+                <li>Data ostatniego sprawdzenia CEIDG</li>
+            </ul>
+            <p style="font-size:14px; opacity:0.7;">
+                Uzupełnia dane JDG, których GUS BIR1 nie obejmuje w pełni.
+                Wymaga tokenu API z <strong>api.biznes.gov.pl</strong>.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FEATURE 3 — BIAŁA LISTA MF (PL)
+     ============================================================ -->
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">MF Biała Lista — weryfikacja VAT</h2>
+        <div class="oe_span6">
+            <p class="oe_mt32" style="font-size:15px;">
+                Kliknij <strong>Sprawdź Białą Listę</strong>, aby odpytać rejestr podatników VAT
+                Ministerstwa Finansów w czasie rzeczywistym:
+            </p>
+            <ul style="font-size:15px; line-height:1.8;">
+                <li>Status: Aktywny / Nieaktywny / Nie znaleziono</li>
+                <li>Lista rachunków bankowych zarejestrowanych w MF</li>
+                <li>
+                    <strong>Automatyczne porównanie:</strong> ostrzeżenie, gdy rachunek
+                    zapisany w Odoo nie figuruje na Białej Liście
+                </li>
+                <li>Data ostatniego sprawdzenia</li>
+            </ul>
+            <p style="font-size:14px; opacity:0.7;">
+                Pomaga zachować zgodność z przepisami o MPP (split payment) —
+                zawsze płać na rachunek z Białej Listy.
+            </p>
+        </div>
+        <div class="oe_span6">
+            <div style="background:#E8F5E9; border-radius:12px; padding:32px; text-align:center;">
+                <div style="font-size:64px;">✅</div>
+                <p style="color:#2E7D32; font-weight:bold; margin-top:12px;">
+                    Ministerstwo Finansów — Biała Lista
+                </p>
+                <p style="color:#555; font-size:13px;">Aktywny podatnik VAT + zarejestrowane rachunki bankowe</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FEATURE 4 — VIES UE (PL)
+     ============================================================ -->
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">VIES UE — walidacja numerów VAT</h2>
+        <div class="oe_span6">
+            <div style="background:#FFF8E1; border-radius:12px; padding:32px; text-align:center;">
+                <div style="font-size:64px;">🇪🇺</div>
+                <p style="color:#F57F17; font-weight:bold; margin-top:12px;">
+                    System VIES UE
+                </p>
+                <p style="color:#555; font-size:13px;">Walidacja VAT dla wszystkich 27 krajów UE</p>
+            </div>
+        </div>
+        <div class="oe_span6">
+            <p class="oe_mt32" style="font-size:15px;">
+                Dla kontrahentów z krajów UE kliknij <strong>Sprawdź VIES</strong>,
+                aby zwalidować numer VAT przez oficjalne API VIES:
+            </p>
+            <ul style="font-size:15px; line-height:1.8;">
+                <li>Status Ważny / Nieważny dla wszystkich 27 krajów UE</li>
+                <li>Nazwa firmy zwrócona z systemu VIES (jeśli dostępna)</li>
+                <li>Data ostatniego sprawdzenia zapisana na kontrahencie</li>
+            </ul>
+            <p style="font-size:14px; opacity:0.7;">
+                Przycisk VIES jest automatycznie ukrywany dla krajów spoza UE —
+                wyświetlany tylko tam, gdzie ma zastosowanie.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FEATURE 5 — AUTO-VERIFICATION (PL)
+     ============================================================ -->
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Automatyczna weryfikacja — harmonogram cron</h2>
+        <div class="oe_span6">
+            <p class="oe_mt32" style="font-size:15px;">
+                Moduł zawiera wbudowany harmonogram automatycznej weryfikacji:
+            </p>
+            <ul style="font-size:15px; line-height:1.8;">
+                <li>Automatyczne sprawdzanie Białej Listy i VIES dla wszystkich kontrahentów</li>
+                <li>Cykl konfigurowalny: Wyłączony / Codziennie / Tygodniowo / Miesięcznie</li>
+                <li>Logi chatter zapisywane tylko przy zmianie statusu — bez zaśmiecania historii</li>
+                <li>Błędy API zapisywane jako status „Błąd" — wpis w historii tylko przy zmianie</li>
+            </ul>
+            <p style="font-size:14px; opacity:0.7;">
+                Interwał konfiguruje się w <em>Ustawienia → Techniczne → PL Partners</em>.
+            </p>
+        </div>
+        <div class="oe_span6">
+            <div style="background:#F3E5F5; border-radius:12px; padding:32px; text-align:center;">
+                <div style="font-size:64px;">🔄</div>
+                <p style="color:#6A1B9A; font-weight:bold; margin-top:12px;">
+                    Automatyczna weryfikacja
+                </p>
+                <p style="color:#555; font-size:13px;">Biała Lista + VIES · logi chatter przy zmianie statusu</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FEATURE 6 — LIST VIEW & SEARCH (PL)
+     ============================================================ -->
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Statusy w liście i filtry wyszukiwarki</h2>
+        <div class="oe_span6">
+            <p class="oe_mt32" style="font-size:15px;">
+                Wyniki weryfikacji widoczne są bez wchodzenia w rekord:
+            </p>
+            <ul style="font-size:15px; line-height:1.8;">
+                <li>Kolumny <strong>Biała Lista</strong> i <strong>VIES</strong> widoczne domyślnie w liście kontrahentów</li>
+                <li>Kolumna <strong>CEIDG</strong> dostępna do włączenia przez ikonkę kolumn</li>
+                <li>Statusy wyświetlane jako kolorowe odznaki (badge)</li>
+                <li>
+                    Szybkie filtry w wyszukiwarce:
+                    <em>Biała lista: Aktywny / Nieaktywny / Nie sprawdzono</em>
+                    i <em>VIES: Prawidłowy / Nieprawidłowy / Nie sprawdzono</em>
+                </li>
+                <li>Każdy filtr automatycznie zawęża wyniki do firm — kontakty indywidualne są ukrywane</li>
+            </ul>
+        </div>
+        <div class="oe_span6">
+            <div style="background:#E8EAF6; border-radius:12px; padding:32px; text-align:center;">
+                <div style="font-size:64px;">📋</div>
+                <p style="color:#283593; font-weight:bold; margin-top:12px;">
+                    Status widoczny na liście
+                </p>
+                <p style="color:#555; font-size:13px;">Kolorowe odznaki · filtry · tylko firmy</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     NIP VALIDATION (PL)
+     ============================================================ -->
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Wbudowana walidacja NIP</h2>
+        <div class="oe_span12" style="text-align:center; padding-bottom:24px;">
+            <p style="font-size:15px; max-width:680px; margin:0 auto;">
+                Przed każdym zapytaniem do zewnętrznego API moduł weryfikuje NIP lokalnie
+                zgodnie z oficjalnym algorytmem sumy kontrolnej. Błędne numery są odrzucane
+                natychmiast — bez zbędnych zapytań do API.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     CONFIGURATION (PL)
+     ============================================================ -->
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Konfiguracja</h2>
+        <div class="oe_span12" style="text-align:center; padding-bottom:16px;">
+            <p style="font-size:15px; max-width:700px; margin:0 auto;">
+                Przejdź do <strong>Ustawienia → Techniczne → PL Partners</strong>, aby wprowadzić klucze API
+                dla GUS BIR1 i CEIDG, przełączyć tryb testowy GUS oraz ustawić interwał automatycznej weryfikacji.
+                Biała Lista MF i VIES nie wymagają klucza API.
+            </p>
+        </div>
+        <div class="oe_span12">
+            <table style="width:100%; border-collapse:collapse; font-size:14px; max-width:700px; margin:0 auto;">
+                <thead>
+                    <tr style="background:#BBDEFB; color:#0D47A1;">
+                        <th style="padding:10px 16px; text-align:left; font-weight:bold;">Usługa</th>
+                        <th style="padding:10px 16px; text-align:left; font-weight:bold;">Klucz API</th>
+                        <th style="padding:10px 16px; text-align:left; font-weight:bold;">Tryb sandbox</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background:#fff; color:#333;">
+                        <td style="padding:10px 16px;">GUS BIR1</td>
+                        <td style="padding:10px 16px;">✅ Wymagany</td>
+                        <td style="padding:10px 16px;">✅ Dostępny</td>
+                    </tr>
+                    <tr style="background:#F5F5F5; color:#333;">
+                        <td style="padding:10px 16px;">CEIDG</td>
+                        <td style="padding:10px 16px;">✅ Wymagany</td>
+                        <td style="padding:10px 16px;">❌ Niepotrzebny</td>
+                    </tr>
+                    <tr style="background:#fff; color:#333;">
+                        <td style="padding:10px 16px;">MF Biała Lista</td>
+                        <td style="padding:10px 16px;">❌ Nie</td>
+                        <td style="padding:10px 16px;">❌ Niepotrzebny</td>
+                    </tr>
+                    <tr style="background:#F5F5F5; color:#333;">
+                        <td style="padding:10px 16px;">VIES UE</td>
+                        <td style="padding:10px 16px;">❌ Nie</td>
+                        <td style="padding:10px 16px;">❌ Niepotrzebny</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     SEPARATOR
+     ============================================================ -->
+<section class="oe_container">
+    <div class="oe_row" style="padding: 24px 0;">
+        <div class="oe_span12">
+            <hr style="border: none; border-top: 3px double rgba(128,128,128,0.4); margin: 0;"/>
+            <p style="text-align:center; font-size:12px; margin:8px 0 0; letter-spacing:2px; text-transform:uppercase; opacity:0.5;">
+                English description below &nbsp;·&nbsp; Opis po angielsku poniżej
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     HERO (EN)
+     ============================================================ -->
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan" style="color:#1565C0;">Polish Partner Verification</h2>
+        <h3 class="oe_slogan">
+            GUS BIR1, CEIDG, MF VAT Whitelist, and EU VIES — verification built into Odoo,
+            status visible directly in the partner list.
+        </h3>
+        <div class="oe_span12" style="text-align:center; padding: 16px 0;">
+            <p style="font-size:16px; max-width:700px; margin:0 auto;">
+                Automatically fill in partner data from official Polish registries and instantly
+                verify whether your counterparty is a registered, active VAT taxpayer — all
+                without leaving the Odoo contact form. Whitelist and VIES statuses are visible
+                directly in the partner list, with quick search filters to find verified
+                or unverified companies in seconds.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FEATURE 1 — GUS BIR1 (EN)
+     ============================================================ -->
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">GUS BIR1 — Auto-fill from the Official Registry</h2>
+        <div class="oe_span6">
+            <p class="oe_mt32" style="font-size:15px;">
+                Enter a NIP number and click <strong>Fetch from GUS</strong>.
+                The module calls the Polish Central Statistical Office (GUS) BIR1 API
+                and automatically populates:
+            </p>
+            <ul style="font-size:15px; line-height:1.8;">
+                <li>Company name</li>
+                <li>Street, city, and ZIP code</li>
+                <li>REGON number</li>
+                <li>VAT/NIP number (normalised from GUS response)</li>
+                <li>Country (automatically set to Poland)</li>
+                <li>Date of last GUS check</li>
+            </ul>
+            <p style="font-size:14px; opacity:0.7;">
+                Both production and sandbox (test) modes are supported.
+                Configure your GUS API key in <em>Settings → Technical → PL Partners</em>.
+            </p>
+        </div>
+        <div class="oe_span6">
+            <div style="background:#E3F2FD; border-radius:12px; padding:32px; text-align:center;">
+                <div style="font-size:64px;">🏛️</div>
+                <p style="color:#1565C0; font-weight:bold; margin-top:12px;">
+                    GUS Central Statistical Office
+                </p>
+                <p style="color:#555; font-size:13px;">NIP → name, address, REGON, country</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FEATURE 2 — CEIDG (EN)
+     ============================================================ -->
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">CEIDG — Sole Proprietor Lookup</h2>
+        <div class="oe_span6">
+            <div style="background:#E0F2F1; border-radius:12px; padding:32px; text-align:center;">
+                <div style="font-size:64px;">🏪</div>
+                <p style="color:#00695C; font-weight:bold; margin-top:12px;">
+                    CEIDG Business Registry
+                </p>
+                <p style="color:#555; font-size:13px;">NIP → sole trader name, address, status, REGON</p>
+            </div>
+        </div>
+        <div class="oe_span6">
+            <p class="oe_mt32" style="font-size:15px;">
+                For partners who are sole proprietors (JDG), click <strong>Fetch from CEIDG</strong>
+                to query the Central Business Activity Register:
+            </p>
+            <ul style="font-size:15px; line-height:1.8;">
+                <li>Trade name, or first and last name if no trade name</li>
+                <li>Business address</li>
+                <li>REGON number</li>
+                <li>CEIDG status: Active / Suspended / Closed</li>
+                <li>Date of last CEIDG check</li>
+            </ul>
+            <p style="font-size:14px; opacity:0.7;">
+                Covers sole traders (JDG) that GUS BIR1 does not fully represent.
+                Requires an API token from <strong>api.biznes.gov.pl</strong>.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FEATURE 3 — MF VAT WHITELIST (EN)
+     ============================================================ -->
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">MF Biała Lista — VAT Whitelist Verification</h2>
+        <div class="oe_span6">
+            <p class="oe_mt32" style="font-size:15px;">
+                Click <strong>Check Whitelist</strong> to query the Ministry of Finance
+                VAT taxpayer registry in real time:
+            </p>
+            <ul style="font-size:15px; line-height:1.8;">
+                <li>Active / Inactive / Not found status</li>
+                <li>List of bank accounts registered with the MF</li>
+                <li>
+                    <strong>Automatic cross-check:</strong> warns you if any bank account
+                    saved in Odoo is <em>not</em> on the whitelist
+                </li>
+                <li>Date of last whitelist check</li>
+            </ul>
+            <p style="font-size:14px; opacity:0.7;">
+                Helps you stay compliant with Polish split-payment (MPP) regulations —
+                always pay to a whitelisted account.
+            </p>
+        </div>
+        <div class="oe_span6">
+            <div style="background:#E8F5E9; border-radius:12px; padding:32px; text-align:center;">
+                <div style="font-size:64px;">✅</div>
+                <p style="color:#2E7D32; font-weight:bold; margin-top:12px;">
+                    Ministry of Finance — Biała Lista
+                </p>
+                <p style="color:#555; font-size:13px;">Active VAT taxpayer + registered bank accounts</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FEATURE 4 — VIES (EN)
+     ============================================================ -->
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">EU VIES — European VAT Number Validation</h2>
+        <div class="oe_span6">
+            <div style="background:#FFF8E1; border-radius:12px; padding:32px; text-align:center;">
+                <div style="font-size:64px;">🇪🇺</div>
+                <p style="color:#F57F17; font-weight:bold; margin-top:12px;">
+                    EU VIES System
+                </p>
+                <p style="color:#555; font-size:13px;">VAT validation for all 27 EU member states</p>
+            </div>
+        </div>
+        <div class="oe_span6">
+            <p class="oe_mt32" style="font-size:15px;">
+                For partners from any EU country, click <strong>Check VIES</strong>
+                to validate the VAT number via the official EU VIES REST API:
+            </p>
+            <ul style="font-size:15px; line-height:1.8;">
+                <li>Valid / Invalid status for all 27 EU member states</li>
+                <li>Registered company name returned from VIES (when available)</li>
+                <li>Date of last VIES check stored on the partner</li>
+            </ul>
+            <p style="font-size:14px; opacity:0.7;">
+                The VIES button is automatically hidden for non-EU countries —
+                only shown when relevant.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FEATURE 5 — AUTO-VERIFICATION (EN)
+     ============================================================ -->
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Automatic Re-verification — Scheduled Cron</h2>
+        <div class="oe_span6">
+            <p class="oe_mt32" style="font-size:15px;">
+                A built-in scheduled job keeps your partner statuses up to date automatically:
+            </p>
+            <ul style="font-size:15px; line-height:1.8;">
+                <li>Re-checks VAT Whitelist and VIES for all relevant partners</li>
+                <li>Configurable interval: Disabled / Daily / Weekly / Monthly</li>
+                <li>Chatter notes written only on status change — no noise on every run</li>
+                <li>API errors written as "Error" status — chatter note only when status changes</li>
+            </ul>
+            <p style="font-size:14px; opacity:0.7;">
+                Configure the interval in <em>Settings → Technical → PL Partners → Re-check Interval</em>.
+            </p>
+        </div>
+        <div class="oe_span6">
+            <div style="background:#F3E5F5; border-radius:12px; padding:32px; text-align:center;">
+                <div style="font-size:64px;">🔄</div>
+                <p style="color:#6A1B9A; font-weight:bold; margin-top:12px;">
+                    Automatic Re-verification
+                </p>
+                <p style="color:#555; font-size:13px;">Whitelist + VIES · chatter on status change only</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FEATURE 6 — LIST VIEW & SEARCH (EN)
+     ============================================================ -->
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Status in the List View &amp; Search Filters</h2>
+        <div class="oe_span6">
+            <p class="oe_mt32" style="font-size:15px;">
+                Verification results are visible without opening each record:
+            </p>
+            <ul style="font-size:15px; line-height:1.8;">
+                <li><strong>Whitelist</strong> and <strong>VIES</strong> status columns visible by default in the partner list</li>
+                <li><strong>CEIDG</strong> column available via the column picker</li>
+                <li>Statuses displayed as coloured badge widgets</li>
+                <li>
+                    Quick search filters:
+                    <em>Whitelist: Active / Inactive / Not checked</em>
+                    and <em>VIES: Valid / Invalid / Not checked</em>
+                </li>
+                <li>Every filter automatically restricts results to companies — individual contacts are excluded</li>
+            </ul>
+        </div>
+        <div class="oe_span6">
+            <div style="background:#E8EAF6; border-radius:12px; padding:32px; text-align:center;">
+                <div style="font-size:64px;">📋</div>
+                <p style="color:#283593; font-weight:bold; margin-top:12px;">
+                    Status Visible in the List
+                </p>
+                <p style="color:#555; font-size:13px;">Coloured badges · filters · companies only</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     NIP VALIDATION (EN)
+     ============================================================ -->
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Built-in NIP Checksum Validation</h2>
+        <div class="oe_span12" style="text-align:center; padding-bottom:24px;">
+            <p style="font-size:15px; max-width:680px; margin:0 auto;">
+                Before any external API call, the module validates the NIP locally
+                using the official Polish checksum algorithm. Invalid NIP numbers
+                are rejected immediately — no unnecessary API requests.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     CONFIGURATION (EN)
+     ============================================================ -->
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Easy Configuration</h2>
+        <div class="oe_span12" style="text-align:center; padding-bottom:16px;">
+            <p style="font-size:15px; max-width:700px; margin:0 auto;">
+                Go to <strong>Settings → Technical → PL Partners</strong> to enter your
+                GUS BIR1 and CEIDG API keys, toggle GUS sandbox (test) mode, and set
+                the automatic re-verification interval.
+                The MF Whitelist and VIES require no API key — they use
+                publicly available REST endpoints.
+            </p>
+        </div>
+        <div class="oe_span12">
+            <table style="width:100%; border-collapse:collapse; font-size:14px; max-width:700px; margin:0 auto;">
+                <thead>
+                    <tr style="background:#BBDEFB; color:#0D47A1;">
+                        <th style="padding:10px 16px; text-align:left; font-weight:bold;">Service</th>
+                        <th style="padding:10px 16px; text-align:left; font-weight:bold;">API Key required</th>
+                        <th style="padding:10px 16px; text-align:left; font-weight:bold;">Sandbox mode</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background:#fff; color:#333;">
+                        <td style="padding:10px 16px;">GUS BIR1</td>
+                        <td style="padding:10px 16px;">✅ Yes</td>
+                        <td style="padding:10px 16px;">✅ Available</td>
+                    </tr>
+                    <tr style="background:#F5F5F5; color:#333;">
+                        <td style="padding:10px 16px;">CEIDG</td>
+                        <td style="padding:10px 16px;">✅ Yes</td>
+                        <td style="padding:10px 16px;">❌ Not needed</td>
+                    </tr>
+                    <tr style="background:#fff; color:#333;">
+                        <td style="padding:10px 16px;">MF Biała Lista</td>
+                        <td style="padding:10px 16px;">❌ No</td>
+                        <td style="padding:10px 16px;">❌ Not needed</td>
+                    </tr>
+                    <tr style="background:#F5F5F5; color:#333;">
+                        <td style="padding:10px 16px;">EU VIES</td>
+                        <td style="padding:10px 16px;">❌ No</td>
+                        <td style="padding:10px 16px;">❌ Not needed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     REQUIREMENTS (EN)
+     ============================================================ -->
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Requirements</h2>
+        <div class="oe_span12" style="text-align:center; padding-bottom:24px;">
+            <ul style="font-size:15px; line-height:1.8; display:inline-block; text-align:left;">
+                <li>Odoo 19.0 Community or Enterprise</li>
+                <li>GUS BIR1 API key — obtain at <strong>api.stat.gov.pl</strong></li>
+                <li>CEIDG API token — register at <strong>api.biznes.gov.pl</strong></li>
+                <li>Internet access for external API calls (GUS, CEIDG, MF, VIES)</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced" style="text-align:center;">
+        <p style="font-size:13px; opacity:0.7;">
+            Developed by <strong>Xpedyt</strong> · Licensed under LGPL-3
+        </p>
+    </div>
+</section>
+
+</body>
+</html>
