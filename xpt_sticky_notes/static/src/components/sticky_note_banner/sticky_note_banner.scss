@@ -1,0 +1,122 @@
+.xpt-sticky-note-banner {
+    --xpt-banner-bg: #fafafa;
+    --xpt-banner-border: #e0e0e0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 16px;
+    border-bottom: 1px solid var(--xpt-banner-border);
+    background: var(--xpt-banner-bg);
+}
+
+.xpt-sticky-notes-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    flex: 1;
+}
+
+.xpt-sticky-note {
+    --xpt-note-color: #333;
+    --xpt-note-meta-color: #666;
+    --xpt-note-bg: #fff9c4;
+    min-width: 180px;
+    max-width: 280px;
+    border-radius: 4px;
+    padding: 8px 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+    word-break: break-word;
+    color: var(--xpt-note-color);
+    background-color: var(--xpt-note-bg);
+
+    &--yellow { --xpt-note-bg: #fff9c4; }
+    &--green  { --xpt-note-bg: #dcedc8; }
+    &--red    { --xpt-note-bg: #ffcdd2; }
+    &--blue   { --xpt-note-bg: #bbdefb; }
+    &--orange { --xpt-note-bg: #ffe0b2; }
+}
+
+.xpt-sticky-note__body {
+    font-size: 0.875rem;
+    white-space: pre-wrap;
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+.xpt-sticky-note__meta {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: 6px;
+    font-size: 0.75rem;
+    color: var(--xpt-note-meta-color);
+}
+
+.xpt-sticky-note__author {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.xpt-sticky-note__btn-icon {
+    background: none;
+    border: none;
+    padding: 0 3px;
+    cursor: pointer;
+    font-size: 0.75rem;
+    line-height: 1;
+    color: var(--xpt-note-meta-color);
+    opacity: 0.6;
+    transition: opacity 0.15s, color 0.15s;
+
+    &:hover {
+        opacity: 1;
+        color: var(--xpt-note-color);
+    }
+}
+
+.xpt-sticky-note__edit-body {
+    --xpt-input-border: #bbb;
+    width: 100%;
+    min-height: 60px;
+    font-size: 0.875rem;
+    border: 1px solid var(--xpt-input-border);
+    border-radius: 3px;
+    padding: 4px;
+    resize: vertical;
+}
+
+.xpt-sticky-note-colors,
+.xpt-tray-colors {
+    display: flex;
+    gap: 6px;
+}
+
+.xpt-color-swatch {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+    padding: 0;
+    flex-shrink: 0;
+
+    &.active {
+        border-color: #333;
+        box-shadow: 0 0 0 1px #333;
+    }
+
+    &--yellow { background-color: #fff9c4; }
+    &--green  { background-color: #dcedc8; }
+    &--red    { background-color: #ffcdd2; }
+    &--blue   { background-color: #bbdefb; }
+    &--orange { background-color: #ffe0b2; }
+}
+
+.xpt-show-more {
+    align-self: center;
+    font-size: 0.8rem;
+    padding: 2px 6px;
+}

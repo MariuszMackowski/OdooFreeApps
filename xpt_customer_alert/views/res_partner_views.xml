@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Partner list: highlight inactive customers -->
+    <record id="xpt_view_partner_tree_inactivity" model="ir.ui.view">
+        <field name="name">xpt_customer_alert.res.partner.list</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_tree"/>
+        <field name="arch" type="xml">
+            <list position="attributes">
+                <attribute name="decoration-warning">xpt_inactivity_level == 1</attribute>
+                <attribute name="decoration-danger">xpt_inactivity_level == 2</attribute>
+            </list>
+            <field name="display_name" position="after">
+                <field name="xpt_inactivity_level" column_invisible="True"/>
+                <field name="xpt_last_sale_date" optional="show" string="Last Sale"/>
+            </field>
+        </field>
+    </record>
+
+    <!-- Partner form: inactivity banner and badge -->
+    <record id="xpt_view_partner_form_inactivity" model="ir.ui.view">
+        <field name="name">xpt_customer_alert.res.partner.form</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="before">
+                <field name="xpt_inactivity_level" invisible="1"/>
+                <field name="xpt_inactivity_banner" invisible="1"/>
+                <div class="alert alert-warning mb-0" role="alert" invisible="xpt_inactivity_level != 1">
+                    <field name="xpt_inactivity_banner" readonly="1" class="fw-bold"/>
+                </div>
+                <div class="alert alert-danger mb-0" role="alert" invisible="xpt_inactivity_level != 2">
+                    <field name="xpt_inactivity_banner" readonly="1" class="fw-bold"/>
+                </div>
+            </xpath>
+            <page name="sales_purchases" position="inside">
+                <group string="Customer Inactivity" name="xpt_inactivity_group">
+                    <field name="xpt_last_sale_date" readonly="True"/>
+                    <field
+                        name="xpt_inactivity_status"
+                        readonly="True"
+                        widget="badge"
+                        decoration-success="xpt_inactivity_status == 'active'"
+                        decoration-warning="xpt_inactivity_status == 'warning'"
+                        decoration-danger="xpt_inactivity_status == 'critical'"
+                    />
+                </group>
+            </page>
+        </field>
+    </record>
+
+    <!-- Partner search: inactivity filters -->
+    <record id="xpt_view_partner_search_inactivity" model="ir.ui.view">
+        <field name="name">xpt_customer_alert.res.partner.search</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_res_partner_filter"/>
+        <field name="arch" type="xml">
+            <filter name="customer" position="after">
+                <separator/>
+                <filter
+                    name="xpt_inactive_warning"
+                    string="Warning (inactive)"
+                    domain="[('xpt_inactivity_level', '=', 1)]"
+                />
+                <filter
+                    name="xpt_inactive_critical"
+                    string="Critical (inactive)"
+                    domain="[('xpt_inactivity_level', '=', 2)]"
+                />
+                <filter
+                    name="xpt_inactive_any"
+                    string="Any Inactive"
+                    domain="[('xpt_inactivity_level', 'in', [1, 2])]"
+                />
+            </filter>
+            <filter name="salesperson" position="before">
+                <filter
+                    name="xpt_group_inactivity"
+                    string="Inactivity Level"
+                    context="{'group_by': 'xpt_inactivity_level'}"
+                />
+            </filter>
+        </field>
+    </record>
+</odoo>

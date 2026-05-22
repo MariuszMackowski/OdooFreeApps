@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates>
+
+    <t t-name="xpt_sticky_notes.StickyNoteBanner">
+        <div t-if="state.notes.length > 0" class="xpt-sticky-note-banner">
+            <!-- Note cards -->
+            <div class="xpt-sticky-notes-list">
+                <t t-foreach="visibleNotes" t-as="note" t-key="note.id">
+                    <div t-attf-class="xpt-sticky-note xpt-sticky-note--#{note.color}">
+                        <!-- Edit mode -->
+                        <t t-if="state.editingId === note.id">
+                            <textarea
+                                class="xpt-sticky-note__edit-body"
+                                t-model="state.editBody"
+                            />
+                            <div class="xpt-sticky-note__actions">
+                                <button
+                                    class="btn btn-sm btn-primary"
+                                    t-on-click="() => saveEdit(note.id)"
+                                >Save</button>
+                                <button
+                                    class="btn btn-sm btn-secondary"
+                                    t-on-click="cancelEdit"
+                                >Cancel</button>
+                            </div>
+                        </t>
+                        <!-- View mode -->
+                        <t t-else="">
+                            <div class="xpt-sticky-note__body" t-esc="note.body"/>
+                            <div class="xpt-sticky-note__meta">
+                                <span class="xpt-sticky-note__author" t-esc="note.author_id[1]"/>
+                                <t t-if="isAuthor(note)">
+                                    <button
+                                        class="xpt-sticky-note__btn-icon"
+                                        title="Edit"
+                                        t-on-click="() => startEdit(note)"
+                                    ><i class="fa fa-pencil"/></button>
+                                    <button
+                                        class="xpt-sticky-note__btn-icon"
+                                        title="Delete"
+                                        t-on-click="() => deleteNote(note.id)"
+                                    ><i class="fa fa-trash-o"/></button>
+                                </t>
+                            </div>
+                        </t>
+                    </div>
+                </t>
+                <button
+                    t-if="hiddenCount > 0 and !state.expanded"
+                    class="btn btn-sm btn-link xpt-show-more"
+                    t-on-click="() => { state.expanded = true; }"
+                >Show <t t-esc="hiddenCount"/> more</button>
+            </div>
+        </div>
+    </t>
+
+    <!--
+        Inject the sticky-note banner above the form content.
+        web.FormView is the static QWeb template rendered by FormController.
+        The Renderer component is the last child inside the Layout component;
+        we insert the banner immediately before it so it appears above the form.
+        model.root is a RelationalRecord that exposes resModel (string) and
+        resId (number|false) as direct getters — verified in relational_model/record.js.
+    -->
+    <t t-inherit="web.FormView" t-inherit-mode="extension">
+        <xpath expr="//t[@t-component='props.Renderer' and @archInfo='archInfo']" position="before">
+            <StickyNoteBanner
+                t-if="model.root.resId"
+                resModel="model.root.resModel"
+                resId="model.root.resId"
+            />
+        </xpath>
+    </t>
+
+</templates>

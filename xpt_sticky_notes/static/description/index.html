@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Xpedyt Sticky Notes</title>
+</head>
+<body>
+
+    <!-- Hero -->
+    <section class="oe_container oe_dark container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h1 class="oe_slogan text-center">Sticky Notes</h1>
+                <h2 class="oe_slogan text-center">Pin internal notes on any record — visible instantly at the top of every form, without leaving the page.</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="oe_container oe_alt container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Overview</h2>
+                <p>
+                    Important context about a customer, an order, or a vendor often lives in someone's head,
+                    a private chat, or a sticky on a physical monitor — not in Odoo where the rest of the team
+                    can see it. Notes added to the chatter get buried under activity logs and email threads.
+                    There is no way to pin something that should stay visible every time someone opens the record.
+                </p>
+                <p>
+                    <strong>Sticky Notes</strong> solves this. Any internal user can pin a color-coded note
+                    directly on any Odoo record — a sale order, a contact, an invoice, a project task, anything
+                    with a form view. Notes appear as a compact banner immediately above the form, so they are
+                    impossible to miss. They stay visible until deliberately removed by their author or an
+                    administrator.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner section -->
+    <section class="oe_container container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Notes banner on every form</h2>
+                <p>
+                    When sticky notes exist for the current record, a banner appears at the very top of the form —
+                    above the fields, above the status bar. Each note shows the author name and is color-coded
+                    so the team can give notes a visual meaning at a glance: yellow for general reminders,
+                    red for blockers, green for approvals, and so on.
+                </p>
+                <p>
+                    If a record has more than five notes, the banner collapses to the five most recent ones
+                    with a "Show more" button. Notes are ordered newest first. Any user can read all notes;
+                    only the author can edit or delete their own.
+                </p>
+                <div class="row mt-3">
+                    <div class="col-12 mb-2">
+                        <img src="note_SO.png" class="img img-fluid rounded" alt="Sticky note banner on a sale order form"/>
+                    </div>
+                    <div class="col-12">
+                        <img src="more_notes_than_max.png" class="img img-fluid rounded" alt="Banner collapsed with Show more button"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Systray section -->
+    <section class="oe_container oe_alt container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Systray icon</h2>
+                <p>
+                    A pin icon appears in the top-right systray next to the messaging and activity buttons.
+                    Click it to open a small dropdown that lets you add a new note for the current record —
+                    without scrolling back to the top of the form or searching for the banner.
+                </p>
+                <p>
+                    The badge updates instantly when notes are added or removed and disappears automatically
+                    when you navigate to a view without a saved record.
+                </p>
+                <div class="row mt-3">
+                    <div class="col-12 col-md-6 mb-2">
+                        <img src="adding_note_light.png" class="img img-fluid rounded" alt="Systray dropdown for adding a note — light mode"/>
+                    </div>
+                    <div class="col-12 col-md-6 mb-2">
+                        <img src="adding_note_dark.png" class="img img-fluid rounded" alt="Systray dropdown for adding a note — dark mode"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Five colors -->
+    <section class="oe_container container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Five colors — your own visual language</h2>
+                <p>
+                    Each note has a color chosen at creation time from five options: yellow, green, red, blue, and orange.
+                    The color is visible on the note card in the banner and can be used however the team sees fit —
+                    severity, department, workflow stage. Colors are shown as clickable swatches in both the
+                    banner's inline form and the systray dropdown.
+                </p>
+                <div class="row mt-3">
+                    <div class="col-12 col-md-6 mb-2">
+                        <img src="all_colors_light.png" class="img img-fluid rounded" alt="All five note colors — light mode"/>
+                    </div>
+                    <div class="col-12 col-md-6 mb-2">
+                        <img src="all_colors_dark.png" class="img img-fluid rounded" alt="All five note colors — dark mode"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key features -->
+    <section class="oe_container oe_alt container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Key features</h2>
+                <ul>
+                    <li><strong>Works on any record</strong> — notes are stored with a model name and record ID, so the module attaches to sale orders, contacts, invoices, purchase orders, project tasks, and every other form in Odoo without any per-model configuration</li>
+                    <li><strong>Inline edit</strong> — click the pencil icon on your own note to edit the text directly in the banner, without opening a separate dialog</li>
+                    <li><strong>Inline delete with confirmation</strong> — delete your own note from the banner; a browser confirmation prompt prevents accidental removal</li>
+                    <li><strong>Add from anywhere</strong> — the systray dropdown lets you add a note without scrolling or navigating; the banner reloads automatically</li>
+                    <li><strong>No configuration required</strong> — install and it works; no settings panel, no cron jobs, no additional setup</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Access & Permissions -->
+    <section class="oe_container container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Access and permissions</h2>
+                <p>
+                    All internal users can read and create notes. Write and delete access is restricted by a
+                    record rule: each user can only modify or remove their own notes. Users with the
+                    <strong>Administrator</strong> access level bypass this restriction and can edit or
+                    delete any note — useful for moderation and cleanup.
+                </p>
+                <p>
+                    The banner is suppressed on new, unsaved records and appears only once a record has been
+                    saved and has an ID, preventing stale notes from appearing during the creation flow.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requirements -->
+    <section class="oe_container oe_dark container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2 class="text-center">Requirements</h2>
+                <ul>
+                    <li>Odoo 19 (Community or Enterprise)</li>
+                    <li>Depends on: <code>web</code> only — no additional modules required</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

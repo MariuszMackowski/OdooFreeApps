@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D47A1"/>
+      <stop offset="100%" style="stop-color:#1976D2"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.12"/>
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="760" height="400" fill="url(#bg)"/>
+
+  <!-- Grid lines -->
+  <line x1="0" y1="100" x2="760" y2="100" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <line x1="0" y1="200" x2="760" y2="200" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <line x1="0" y1="300" x2="760" y2="300" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <line x1="190" y1="0" x2="190" y2="400" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <line x1="380" y1="0" x2="380" y2="400" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <line x1="570" y1="0" x2="570" y2="400" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="50" y="85" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#ffffff" letter-spacing="-1">Text Snippets</text>
+
+  <!-- Subtitle -->
+  <text x="52" y="122" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#90CAF9" letter-spacing="0.5">Reusable text, inserted anywhere · Odoo 19</text>
+
+  <!-- Divider -->
+  <line x1="50" y1="140" x2="460" y2="140" stroke="#42A5F5" stroke-width="2" stroke-opacity="0.6"/>
+
+  <!-- Pills row 1 -->
+  <rect x="50" y="158" width="110" height="36" rx="18" fill="#ffffff" fill-opacity="0.15"/>
+  <text x="105" y="181" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">// Trigger</text>
+
+  <rect x="172" y="158" width="140" height="36" rx="18" fill="#ffffff" fill-opacity="0.15"/>
+  <text x="242" y="181" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Any Text Field</text>
+
+  <!-- Pills row 2 -->
+  <rect x="50" y="206" width="160" height="36" rx="18" fill="#ffffff" fill-opacity="0.15"/>
+  <text x="130" y="229" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Global &amp; Personal</text>
+
+  <rect x="222" y="206" width="150" height="36" rx="18" fill="#ffffff" fill-opacity="0.15"/>
+  <text x="297" y="229" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Chatter Button</text>
+
+  <!-- Tagline -->
+  <text x="50" y="330" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#90CAF9" opacity="0.8">Type // to search · Click to insert · Global shared or personal per user</text>
+
+  <!-- Snippet dropdown preview (right side) -->
+  <g transform="translate(480, 110)">
+    <!-- Input bar mock -->
+    <rect x="0" y="0" width="250" height="38" rx="6" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.20" stroke-width="1"/>
+    <text x="12" y="24" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff" opacity="0.55">Message...</text>
+    <text x="190" y="24" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#F9A825">//</text>
+
+    <!-- Dropdown panel -->
+    <rect x="0" y="46" width="250" height="158" rx="6" fill="#1A237E" fill-opacity="0.92" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+
+    <!-- Item 1 (highlighted) -->
+    <rect x="4" y="50" width="242" height="36" rx="4" fill="#ffffff" fill-opacity="0.12"/>
+    <text x="14" y="72" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Thank you for your order</text>
+    <text x="236" y="72" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#90CAF9" text-anchor="end">//thanks</text>
+
+    <!-- Item 2 -->
+    <text x="14" y="109" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" opacity="0.85">Please confirm receipt</text>
+    <text x="236" y="109" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#90CAF9" text-anchor="end">//conf</text>
+
+    <!-- Divider -->
+    <line x1="8" y1="124" x2="242" y2="124" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+
+    <!-- Item 3 -->
+    <text x="14" y="148" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" opacity="0.85">Invoice will be issued by Friday</text>
+
+    <!-- Item 4 -->
+    <text x="14" y="187" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" opacity="0.85">Shipment dispatched today</text>
+  </g>
+
+  <!-- Branding -->
+  <text x="742" y="390" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff" opacity="0.4" text-anchor="end">by Xpedyt · LGPL-3</text>
+</svg>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Xpedyt Customer Inactivity Alert</title>
+</head>
+<body>
+
+    <!-- Hero section -->
+    <section class="oe_container oe_dark container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h1 class="oe_slogan text-center">Customer Inactivity Alert</h1>
+                <h2 class="oe_slogan text-center">Know when your customers go quiet — color-coded inactivity tracking with automatic email reports.</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="oe_container oe_alt container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2 class="text-center">Overview</h2>
+                <p>
+                    Sales teams often don't notice when a regular customer simply stops ordering. There is no alert,
+                    no visual signal — the gap only becomes visible weeks later when someone manually reviews old invoices.
+                    By then the relationship may already be at risk.
+                </p>
+                <p>
+                    <strong>Customer Inactivity Alert</strong> solves this automatically. It tracks the date of each
+                    customer's last confirmed sale and compares it against configurable warning and critical thresholds.
+                    Customers that have gone quiet are highlighted in yellow or red in the partner list, a banner appears
+                    directly on their contact form, and a daily email digest lets assigned salespersons act before a
+                    customer is lost.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner list -->
+    <section class="oe_container container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Color-coded partner list</h2>
+                <p>
+                    Inactive customers are highlighted directly in the partner list — yellow for warning, red for critical.
+                    No extra steps needed: the status is recomputed automatically every day by a background cron job.
+                </p>
+                <p>
+                    The <strong>Last Sale</strong> column is available as an optional column so you can see at a glance
+                    how long each customer has been quiet.
+                </p>
+                <img src="partner_list_view.png" class="img-fluid rounded" alt="Partner list with inactivity highlighting"/>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner banner -->
+    <section class="oe_container oe_alt container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Alert banner on the contact form</h2>
+                <p>
+                    When you open an inactive customer's contact form, a banner is shown at the top of the page.
+                    Yellow for warning, red for critical — with the date of the last sale included so you have
+                    full context without switching views.
+                </p>
+                <img src="partner_banner.png" class="img-fluid rounded" alt="Inactivity banner on partner form"/>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="oe_container container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Filters and group-by</h2>
+                <p>
+                    Dedicated search filters let you instantly narrow the partner list to inactive customers:
+                </p>
+                <ul>
+                    <li><strong>Warning (inactive)</strong> — customers past the warning threshold</li>
+                    <li><strong>Critical (inactive)</strong> — customers past the critical threshold</li>
+                    <li><strong>Any Inactive</strong> — all customers with any inactivity flag</li>
+                    <li><strong>Group by Inactivity Level</strong> — segment the list by status</li>
+                </ul>
+                <img src="filters.png" class="img-fluid rounded" alt="Inactivity search filters"/>
+            </div>
+        </div>
+    </section>
+
+    <!-- Email report -->
+    <section class="oe_container oe_alt container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Daily email report</h2>
+                <p>
+                    An optional daily email report lists all inactive customers grouped by severity.
+                    You can send it to assigned salespersons — each receiving only their own customers —
+                    and to a fixed list of additional recipients who always get the full report.
+                </p>
+                <img src="email.png" class="img-fluid rounded" alt="Daily inactivity email report"/>
+            </div>
+        </div>
+    </section>
+
+    <!-- Configuration -->
+    <section class="oe_container container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Configuration</h2>
+                <p>
+                    All settings are found under <strong>Settings → Customer Alert</strong>.
+                </p>
+                <ul>
+                    <li><strong>Warning threshold (days)</strong> — days without a sale before a customer is flagged as Warning (yellow)</li>
+                    <li><strong>Critical threshold (days)</strong> — days without a sale before a customer is flagged as Critical (red)</li>
+                    <li><strong>Recompute batch size</strong> — number of partners processed per batch during recompute; reduce if the server has limited memory</li>
+                    <li><strong>Enable email report</strong> — turns on the daily email digest</li>
+                    <li><strong>Send to assigned salesperson</strong> — each salesperson receives a report with only their own inactive customers</li>
+                    <li><strong>Additional email recipients</strong> — fixed contacts who always receive the full inactive customer list</li>
+                </ul>
+                <img src="settings.png" class="img-fluid rounded" alt="Customer Alert settings"/>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requirements -->
+    <section class="oe_container oe_dark container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2 class="text-center">Requirements</h2>
+                <ul>
+                    <li>Odoo 19</li>
+                    <li>Module dependency: <code>sale</code></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

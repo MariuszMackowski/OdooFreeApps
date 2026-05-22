@@ -1,0 +1,106 @@
+.xpt-sticky-note-tray {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.xpt-tray-btn {
+    position: relative;
+    background: none;
+    border: none;
+    padding: 0 8px;
+    cursor: pointer;
+    line-height: 1;
+    transition: opacity 0.15s;
+
+    &.disabled {
+        opacity: 0.4;
+        cursor: default;
+    }
+
+    &.active .xpt-tray-pin-icon {
+        color: #1565c0;
+    }
+}
+
+.xpt-tray-pin-icon {
+    font-size: 1.15rem;
+    color: #546e7a;
+    transform: rotate(45deg);
+    display: inline-block;
+    transition: color 0.15s;
+
+    .xpt-tray-btn:not(.disabled):hover & {
+        color: #1565c0;
+    }
+}
+
+.xpt-tray-badge {
+    position: absolute;
+    top: -4px;
+    right: 2px;
+    background: #e53935;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 0.65rem;
+    font-weight: bold;
+    padding: 0 4px;
+    min-width: 16px;
+    text-align: center;
+    line-height: 16px;
+}
+
+.xpt-tray-dropdown {
+    --xpt-tray-dropdown-bg: #fff;
+    --xpt-tray-dropdown-border: #ddd;
+    --xpt-tray-dropdown-header-border: #eee;
+    position: absolute;
+    top: calc(100% + 4px);
+    right: 0;
+    z-index: 1000;
+    background: var(--xpt-tray-dropdown-bg);
+    border: 1px solid var(--xpt-tray-dropdown-border);
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 12px;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.xpt-tray-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    border-bottom: 1px solid var(--xpt-tray-dropdown-header-border);
+    padding-bottom: 6px;
+}
+
+.xpt-tray-count {
+    background: #e0e0e0;
+    border-radius: 10px;
+    padding: 1px 6px;
+    font-size: 0.75rem;
+}
+
+.xpt-tray-new-body {
+    width: 100%;
+    min-height: 70px;
+    font-size: 0.875rem;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+    padding: 4px;
+    resize: vertical;
+}
+
+.xpt-tray-colors {
+    display: flex;
+    gap: 6px;
+}
+
+.xpt-tray-form-actions {
+    display: flex;
+    gap: 6px;
+}

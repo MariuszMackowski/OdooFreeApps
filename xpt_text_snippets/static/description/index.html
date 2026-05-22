@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Xpedyt Text Snippets</title>
+</head>
+<body>
+
+    <!-- Hero -->
+    <section class="oe_container oe_dark container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h1 class="oe_slogan text-center">Text Snippets</h1>
+                <h2 class="oe_slogan text-center">Define reusable text once — insert it anywhere in Odoo with a <code>//</code> keystroke or a single click in the chatter.</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="oe_container oe_alt container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Overview</h2>
+                <p>
+                    Sales reps, support agents, and operations staff type the same sentences dozens of times
+                    every day — order confirmations, shipping updates, payment reminders, apology templates.
+                    There is no built-in way to store these phrases in Odoo and insert them in a single
+                    action, regardless of which text field you are in.
+                </p>
+                <p>
+                    <strong>Text Snippets</strong> solves this. Create a library of reusable text fragments —
+                    global ones shared with the whole company or personal ones just for you — then type
+                    <code>//</code> in <em>any</em> text field to get an instant searchable dropdown.
+                    Pick a snippet and it replaces the <code>//</code> at the cursor. No clipboard, no switching
+                    tabs, no retyping.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- // Trigger -->
+    <section class="oe_container container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Type <code>//</code> — anywhere</h2>
+                <p>
+                    The trigger works in every text input, textarea, and rich-text field across the entire
+                    Odoo backend — chatter messages, internal notes, description fields, search bars, form
+                    inputs. The moment you type <code>//</code>, a dropdown appears listing your available
+                    snippets. Keep typing to filter by title or shortcut keyword. Click a snippet to insert it.
+                    Press Escape to dismiss.
+                </p>
+                <p>
+                    Snippets are loaded and cached locally (refreshed every 5 minutes), so the dropdown
+                    is instant on subsequent triggers. Navigate the list with the arrow keys and press
+                    Enter to insert, or simply click.
+                </p>
+            </div>
+        </div>
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span6 col-md-6 text-center">
+                <p><em>Chatter — dropdown after typing <code>//</code></em></p>
+                <img class="img img-fluid d-block mx-auto" src="msg_before.png" alt="Snippet dropdown in chatter"/>
+            </div>
+            <div class="oe_span6 col-md-6 text-center">
+                <p><em>Form field — works in any input</em></p>
+                <img class="img img-fluid d-block mx-auto" src="text_field.png" alt="Snippet dropdown in form field"/>
+            </div>
+        </div>
+        <div class="oe_row oe_spaced row mt-3">
+            <div class="oe_span12 col-12 text-center">
+                <p><em>After selecting a snippet — text inserted at cursor</em></p>
+                <img class="img img-fluid d-block mx-auto" style="max-width: 600px;" src="msg_after.png" alt="Snippet inserted into chatter message"/>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatter button -->
+    <section class="oe_container oe_alt container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Chatter toolbar button</h2>
+                <p>
+                    An additional icon appears in the chatter compose toolbar alongside the emoji and
+                    attachment buttons. Click it to open the snippet list without typing <code>//</code> first —
+                    useful when you want to browse all available snippets before choosing, or when drafting
+                    a longer message and want to insert a snippet mid-text.
+                </p>
+            </div>
+        </div>
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12 text-center">
+                <img class="img img-fluid d-block mx-auto" src="msg_button.png" alt="Snippet button in chatter toolbar"/>
+            </div>
+        </div>
+    </section>
+
+    <!-- Snippet management -->
+    <section class="oe_container container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Managing snippets</h2>
+                <p>
+                    Snippets are managed from <strong>Settings → Text Snippets</strong>.
+                    Each snippet has:
+                </p>
+                <ul>
+                    <li><strong>Title</strong> — displayed in the dropdown list</li>
+                    <li><strong>Shortcut</strong> — optional short keyword (e.g. <code>thanks</code>) used for filtering when you type <code>//thanks</code></li>
+                    <li><strong>Content</strong> — the text that gets inserted</li>
+                    <li><strong>Owner</strong> — leave blank to create a global snippet visible to all users; set to a user for a personal snippet (admins only)</li>
+                    <li><strong>Sequence</strong> — controls display order in the dropdown</li>
+                </ul>
+                <p>
+                    The default filter shows your own snippets. Switch to <em>Global</em> to see
+                    company-wide snippets, or <em>All</em> to see everything. Snippets can be archived
+                    instead of deleted — use the <em>Action → Archive</em> menu and the <em>Archived</em>
+                    search filter to manage them.
+                </p>
+            </div>
+        </div>
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12 text-center">
+                <img class="img img-fluid d-block mx-auto" src="snippets_list.png" alt="Text Snippets list view in Settings"/>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key features -->
+    <section class="oe_container oe_alt container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Key features</h2>
+                <ul>
+                    <li><strong>Works everywhere</strong> — any <code>&lt;input&gt;</code>, <code>&lt;textarea&gt;</code>, or <code>contenteditable</code> element in the Odoo backend, including the HTML editor and chatter</li>
+                    <li><strong>Global and personal snippets</strong> — company-wide library managed by admins, plus a private library for each user</li>
+                    <li><strong>Shortcut keywords</strong> — type <code>//inv</code> to immediately narrow to snippets tagged with the <em>inv</em> shortcut</li>
+                    <li><strong>Chatter toolbar button</strong> — one-click access to the full snippet list directly from the compose area</li>
+                    <li><strong>Keyboard navigation</strong> — use ↑ ↓ to navigate the dropdown and Enter to insert; Escape to dismiss</li>
+                    <li><strong>Instant filtering</strong> — snippets are cached locally (5-minute TTL); subsequent searches are synchronous</li>
+                    <li><strong>No configuration required</strong> — install and start creating snippets; no settings to toggle, no cron jobs</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Access & Permissions -->
+    <section class="oe_container container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2>Access and permissions</h2>
+                <p>
+                    All internal users can read all snippets (global and personal) and create their own.
+                    Write and delete access is restricted by record rules:
+                </p>
+                <ul>
+                    <li>Regular users can edit and delete only their own snippets (<code>user_id = current user</code>)</li>
+                    <li>Global snippets (<code>user_id</code> blank) can only be edited or deleted by administrators</li>
+                    <li>Administrators have unrestricted access to all snippets</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requirements -->
+    <section class="oe_container oe_dark container">
+        <div class="oe_row oe_spaced row">
+            <div class="oe_span12 col-12">
+                <h2 class="text-center">Requirements</h2>
+                <ul>
+                    <li>Odoo 19 (Community or Enterprise)</li>
+                    <li>Depends on: <code>mail</code></li>
+                    <li>License: LGPL-3 · Free to use and modify</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

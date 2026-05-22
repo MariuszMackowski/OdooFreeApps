@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="xpt_res_config_settings_view_inactivity" model="ir.ui.view">
+        <field name="name">xpt_customer_alert.settings</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Customer Alert" string="Customer Alert" name="xpt_customer_alert">
+                    <block title="Customer Inactivity Alert" id="xpt_inactivity_setting_container">
+
+                        <div class="text-muted mb-2">
+                            Changing the thresholds below will immediately trigger a status recompute for all customers.
+                        </div>
+
+                        <setting id="xpt_inactivity_warning_days">
+                            <div>
+                                <label for="xpt_inactivity_warning_days" class="o_form_label me-2"/>
+                                <field name="xpt_inactivity_warning_days" class="oe_inline"/> days
+                            </div>
+                            <div class="text-muted mt8">
+                                Customers inactive longer than this are highlighted in yellow.
+                            </div>
+                        </setting>
+
+                        <setting id="xpt_inactivity_critical_days">
+                            <div>
+                                <label for="xpt_inactivity_critical_days" class="o_form_label me-2"/>
+                                <field name="xpt_inactivity_critical_days" class="oe_inline"/> days
+                            </div>
+                            <div class="text-muted mt8">
+                                Customers inactive longer than this are highlighted in red.
+                            </div>
+                        </setting>
+
+                        <setting id="xpt_inactivity_batch_size">
+                            <div>
+                                <label for="xpt_inactivity_batch_size" class="o_form_label me-2"/>
+                                <field name="xpt_inactivity_batch_size" class="oe_inline"/>
+                            </div>
+                            <div class="text-muted mt8">
+                                Number of partners processed in a single batch when recomputing inactivity levels. 
+                            </div>
+                        </setting>
+
+                        <setting id="xpt_inactivity_email_enabled"
+                                  help="Send a daily email report listing inactive customers.">
+                            <field name="xpt_inactivity_email_enabled"/>
+                        </setting>
+
+                        <setting id="xpt_inactivity_email_salesperson"
+                                  help="Each salesperson receives a report showing only their own inactive customers."
+                                  invisible="not xpt_inactivity_email_enabled">
+                            <field name="xpt_inactivity_email_salesperson"/>
+                        </setting>
+
+                        <setting id="xpt_inactivity_email_recipients"
+                                  invisible="not xpt_inactivity_email_enabled">
+                            <div>
+                                <label for="xpt_inactivity_email_recipients" class="o_form_label me-2"/>
+                                <field
+                                    name="xpt_inactivity_email_recipients"
+                                    widget="many2many_tags"
+                                    options="{'no_create': True}"
+                                />
+                            </div>
+                            <div class="text-muted mt8">
+                                These contacts always receive the full inactive customer list.
+                            </div>
+                        </setting>
+
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,23 @@
+// In the dark bundle $o-gray-* variables are overridden by
+// web_enterprise/static/src/scss/primary_variables.dark.scss before compilation,
+// so these resolve to the correct dark-palette values automatically.
+.xpt-snippet-dropdown {
+    background: $o-view-background-color;
+    border-color: $o-gray-300;
+    color: $o-gray-900;
+
+    .xpt-snippet-item {
+        &:hover,
+        &.xpt-snippet-active {
+            background: $o-gray-300;
+        }
+
+        .xpt-snippet-shortcut {
+            color: $o-gray-600;
+        }
+    }
+
+    .xpt-snippet-empty {
+        color: $o-gray-600;
+    }
+}

@@ -1,0 +1,267 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* xpt_customer_alert
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e-20260513\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-22 05:49+0000\n"
+"PO-Revision-Date: 2026-05-22 05:49+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields.selection,name:xpt_customer_alert.selection__res_partner__xpt_inactivity_status__active
+msgid "Active"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_company__xpt_inactivity_email_recipients
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_config_settings__xpt_inactivity_email_recipients
+msgid "Additional Email Recipients"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_view_partner_search_inactivity
+msgid "Any Inactive"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_res_config_settings_view_inactivity
+msgid ""
+"Changing the thresholds below will immediately trigger a status recompute "
+"for all customers."
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model,name:xpt_customer_alert.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model,name:xpt_customer_alert.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model,name:xpt_customer_alert.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model,website_form_label:xpt_customer_alert.model_res_partner
+msgid "Create a Customer"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields.selection,name:xpt_customer_alert.selection__res_partner__xpt_inactivity_status__critical
+msgid "Critical"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_view_partner_search_inactivity
+msgid "Critical (inactive)"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_company__xpt_inactivity_critical_days
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_config_settings__xpt_inactivity_critical_days
+msgid "Critical Threshold (days)"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.mail_template_inactivity_report
+msgid "Critical — no order for more than"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_res_config_settings_view_inactivity
+msgid "Customer Alert"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_view_partner_form_inactivity
+msgid "Customer Inactivity"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_res_config_settings_view_inactivity
+msgid "Customer Inactivity Alert"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.mail_template_inactivity_report
+msgid "Customer Inactivity Report –"
+msgstr ""
+
+#. module: xpt_customer_alert
+#. odoo-python
+#: code:addons/xpt_customer_alert/models/res_partner.py:0
+msgid "Customer Inactivity Report – %s"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.actions.server,name:xpt_customer_alert.ir_cron_xpt_inactivity_report_ir_actions_server
+msgid "Customer Inactivity — Daily Recompute and Email Report"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_res_config_settings_view_inactivity
+msgid "Customers inactive longer than this are highlighted in red."
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_res_config_settings_view_inactivity
+msgid "Customers inactive longer than this are highlighted in yellow."
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.mail_template_inactivity_report
+msgid "Days Inactive"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_company__display_name
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_partner__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_res_config_settings_view_inactivity
+msgid ""
+"Each salesperson receives a report showing only their own inactive "
+"customers."
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_company__xpt_inactivity_email_enabled
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_config_settings__xpt_inactivity_email_enabled
+msgid "Enable Email Report"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_company__id
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_config_settings__id
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_partner__id
+msgid "ID"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_partner__xpt_inactivity_banner
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_users__xpt_inactivity_banner
+msgid "Inactivity Banner"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_partner__xpt_inactivity_level
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_users__xpt_inactivity_level
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_view_partner_search_inactivity
+msgid "Inactivity Level"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_partner__xpt_inactivity_status
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_users__xpt_inactivity_status
+msgid "Inactivity Status"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.mail_template_inactivity_report
+msgid "Last Order"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_view_partner_tree_inactivity
+msgid "Last Sale"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_partner__xpt_last_sale_date
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_users__xpt_last_sale_date
+msgid "Last Sale Date"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_res_config_settings_view_inactivity
+msgid ""
+"Number of partners processed in a single batch when recomputing inactivity "
+"levels."
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.mail_template_inactivity_report
+msgid "Partner"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_company__xpt_inactivity_batch_size
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_config_settings__xpt_inactivity_batch_size
+msgid "Recompute Batch Size"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_res_config_settings_view_inactivity
+msgid "Send a daily email report listing inactive customers."
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_company__xpt_inactivity_email_salesperson
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_config_settings__xpt_inactivity_email_salesperson
+msgid "Send to Assigned Salesperson"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_res_config_settings_view_inactivity
+msgid "These contacts always receive the full inactive customer list."
+msgstr ""
+
+#. module: xpt_customer_alert
+#. odoo-python
+#: code:addons/xpt_customer_alert/models/res_partner.py:0
+msgid "This customer is becoming inactive — last sale on %s."
+msgstr ""
+
+#. module: xpt_customer_alert
+#. odoo-python
+#: code:addons/xpt_customer_alert/models/res_partner.py:0
+msgid "This customer is inactive — last sale on %s."
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields.selection,name:xpt_customer_alert.selection__res_partner__xpt_inactivity_status__warning
+msgid "Warning"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_view_partner_search_inactivity
+msgid "Warning (inactive)"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_company__xpt_inactivity_warning_days
+#: model:ir.model.fields,field_description:xpt_customer_alert.field_res_config_settings__xpt_inactivity_warning_days
+msgid "Warning Threshold (days)"
+msgstr ""
+
+#. module: xpt_customer_alert
+#. odoo-python
+#: code:addons/xpt_customer_alert/models/res_company.py:0
+msgid "Warning threshold must be less than the critical threshold."
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.mail_template_inactivity_report
+msgid "Warning — no order for more than"
+msgstr ""
+
+#. module: xpt_customer_alert
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.mail_template_inactivity_report
+#: model_terms:ir.ui.view,arch_db:xpt_customer_alert.xpt_res_config_settings_view_inactivity
+msgid "days"
+msgstr ""

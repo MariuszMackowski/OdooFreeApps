@@ -1,0 +1,32 @@
+.xpt-sticky-note-banner {
+    --xpt-banner-bg: #1e1e1e;
+    --xpt-banner-border: #3a3a3a;
+}
+
+.xpt-sticky-note {
+    --xpt-note-color: #e8e8e8;
+    --xpt-note-meta-color: #aaa;
+
+    &--yellow { --xpt-note-bg: #3d3510; }
+    &--green  { --xpt-note-bg: #1e3318; }
+    &--red    { --xpt-note-bg: #3d1c1c; }
+    &--blue   { --xpt-note-bg: #162840; }
+    &--orange { --xpt-note-bg: #3d2810; }
+}
+
+.xpt-sticky-note__edit-body {
+    --xpt-input-border: #555;
+}
+
+.xpt-color-swatch {
+    &--yellow { background-color: #3d3510; }
+    &--green  { background-color: #1e3318; }
+    &--red    { background-color: #3d1c1c; }
+    &--blue   { background-color: #162840; }
+    &--orange { background-color: #3d2810; }
+
+    &.active {
+        border-color: #e8e8e8;
+        box-shadow: 0 0 0 1px #e8e8e8;
+    }
+}

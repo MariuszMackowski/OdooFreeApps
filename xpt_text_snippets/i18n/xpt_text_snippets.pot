@@ -1,0 +1,144 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* xpt_text_snippets
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e-20260513\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-22 14:26+0000\n"
+"PO-Revision-Date: 2026-05-22 14:26+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,field_description:xpt_text_snippets.field_xpt_snippet__active
+msgid "Active"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model_terms:ir.ui.view,arch_db:xpt_text_snippets.xpt_snippet_view_search
+msgid "Archived"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,field_description:xpt_text_snippets.field_xpt_snippet__body
+msgid "Content"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,field_description:xpt_text_snippets.field_xpt_snippet__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,field_description:xpt_text_snippets.field_xpt_snippet__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,field_description:xpt_text_snippets.field_xpt_snippet__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model_terms:ir.ui.view,arch_db:xpt_text_snippets.xpt_snippet_view_search
+msgid "Global"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,field_description:xpt_text_snippets.field_xpt_snippet__id
+msgid "ID"
+msgstr ""
+
+#. module: xpt_text_snippets
+#. odoo-javascript
+#: code:addons/xpt_text_snippets/static/src/composer_action.js:0
+msgid "Insert Snippet"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,field_description:xpt_text_snippets.field_xpt_snippet__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,field_description:xpt_text_snippets.field_xpt_snippet__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,help:xpt_text_snippets.field_xpt_snippet__user_id
+#: model_terms:ir.ui.view,arch_db:xpt_text_snippets.xpt_snippet_view_form
+msgid "Leave empty to make this snippet available to all users."
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model_terms:ir.ui.view,arch_db:xpt_text_snippets.xpt_snippet_view_search
+msgid "Mine"
+msgstr ""
+
+#. module: xpt_text_snippets
+#. odoo-javascript
+#: code:addons/xpt_text_snippets/static/src/snippet_service.js:0
+msgid "No snippets found"
+msgstr ""
+
+#. module: xpt_text_snippets
+#. odoo-python
+#: code:addons/xpt_text_snippets/models/xpt_snippet.py:0
+msgid "Only administrators can create global snippets."
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,field_description:xpt_text_snippets.field_xpt_snippet__user_id
+msgid "Owner"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,field_description:xpt_text_snippets.field_xpt_snippet__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,help:xpt_text_snippets.field_xpt_snippet__shortcut
+msgid "Short keyword used to filter snippets when typing // in a text field."
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,field_description:xpt_text_snippets.field_xpt_snippet__shortcut
+msgid "Shortcut"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model_terms:ir.ui.view,arch_db:xpt_text_snippets.xpt_snippet_view_form
+msgid "Snippet content..."
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model,name:xpt_text_snippets.model_xpt_snippet
+#: model_terms:ir.ui.view,arch_db:xpt_text_snippets.xpt_snippet_view_form
+msgid "Text Snippet"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.actions.act_window,name:xpt_text_snippets.xpt_snippet_action
+#: model:ir.ui.menu,name:xpt_text_snippets.xpt_snippet_menu
+#: model_terms:ir.ui.view,arch_db:xpt_text_snippets.xpt_snippet_view_list
+#: model_terms:ir.ui.view,arch_db:xpt_text_snippets.xpt_snippet_view_search
+msgid "Text Snippets"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model:ir.model.fields,field_description:xpt_text_snippets.field_xpt_snippet__name
+msgid "Title"
+msgstr ""
+
+#. module: xpt_text_snippets
+#: model_terms:ir.ui.view,arch_db:xpt_text_snippets.xpt_snippet_view_form
+msgid "e.g. conf, thanks, invoice"
+msgstr ""

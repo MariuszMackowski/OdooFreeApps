@@ -1,0 +1,20 @@
+{
+    "name": "Customer Inactivity Alert",
+    "version": "19.0.1.0.0",
+    "summary": "Track customer inactivity and alert when clients stop ordering",
+    "author": "Xpedyt",
+    "website": "https://xpedyt.pl",
+    "license": "LGPL-3",
+    "category": "Sales/Sales",
+    "depends": ["sale"],
+    "data": [
+        "views/res_config_settings_views.xml",
+        "views/res_partner_views.xml",
+        "data/mail_template.xml",
+        "data/ir_cron.xml",
+    ],
+    "images": ["static/description/banner.png"],
+    "installable": True,
+    "auto_install": False,
+    "application": False,
+}

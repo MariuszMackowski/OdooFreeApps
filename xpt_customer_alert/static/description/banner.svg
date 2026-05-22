@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D47A1"/>
+      <stop offset="100%" style="stop-color:#1976D2"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.12"/>
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="760" height="400" fill="url(#bg)"/>
+
+  <!-- Grid lines -->
+  <line x1="0" y1="100" x2="760" y2="100" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <line x1="0" y1="200" x2="760" y2="200" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <line x1="0" y1="300" x2="760" y2="300" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <line x1="190" y1="0" x2="190" y2="400" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <line x1="380" y1="0" x2="380" y2="400" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <line x1="570" y1="0" x2="570" y2="400" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="50" y="85" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#ffffff" letter-spacing="-1">Customer Alert</text>
+
+  <!-- Subtitle -->
+  <text x="52" y="122" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#90CAF9" letter-spacing="0.5">Inactivity detection &amp; automated alerts · Odoo 19</text>
+
+  <!-- Divider -->
+  <line x1="50" y1="140" x2="460" y2="140" stroke="#42A5F5" stroke-width="2" stroke-opacity="0.6"/>
+
+  <!-- Pills row 1 -->
+  <rect x="50" y="158" width="162" height="36" rx="18" fill="#ffffff" fill-opacity="0.15"/>
+  <text x="131" y="181" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Inactivity Tracking</text>
+
+  <rect x="224" y="158" width="115" height="36" rx="18" fill="#ffffff" fill-opacity="0.15"/>
+  <text x="281" y="181" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Email Alerts</text>
+
+  <!-- Pills row 2 -->
+  <rect x="50" y="206" width="155" height="36" rx="18" fill="#ffffff" fill-opacity="0.15"/>
+  <text x="127" y="229" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Auto Cron Check</text>
+
+  <rect x="217" y="206" width="168" height="36" rx="18" fill="#ffffff" fill-opacity="0.15"/>
+  <text x="301" y="229" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Per-Customer Days</text>
+
+  <rect x="397" y="206" width="105" height="36" rx="18" fill="#ffffff" fill-opacity="0.15"/>
+  <text x="449" y="229" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Chatter Log</text>
+
+  <!-- Tagline -->
+  <text x="50" y="330" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#90CAF9" opacity="0.8">Per-customer threshold · Scheduled checks · Manager notifications</text>
+
+  <!-- Customer status cards -->
+  <g transform="translate(492, 140)">
+    <!-- Card 1: Active customer -->
+    <rect x="0" y="0" width="240" height="70" rx="10" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+    <circle cx="31" cy="35" r="17" fill="#4CAF50" fill-opacity="0.9"/>
+    <text x="31" y="41" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle">&#x2713;</text>
+    <text x="60" y="23" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Kowalski Sp. z o.o.</text>
+    <text x="60" y="40" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#A5D6A7">Last order: 12 days ago</text>
+    <text x="60" y="56" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#90CAF9" opacity="0.7">Threshold: 30 days</text>
+
+    <!-- Card 2: At risk customer -->
+    <rect x="0" y="84" width="240" height="70" rx="10" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+    <circle cx="31" cy="119" r="17" fill="#FF9800" fill-opacity="0.9"/>
+    <text x="31" y="125" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">!</text>
+    <text x="60" y="107" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">ABC Trading</text>
+    <text x="60" y="124" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#FFE0B2">Last order: 25 days ago</text>
+    <text x="60" y="140" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#90CAF9" opacity="0.7">Approaching threshold</text>
+
+    <!-- Card 3: Inactive customer - alert sent -->
+    <rect x="0" y="168" width="240" height="70" rx="10" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+    <circle cx="31" cy="203" r="17" fill="#F44336" fill-opacity="0.9"/>
+    <text x="31" y="210" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle">&#x2715;</text>
+    <text x="60" y="191" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">XYZ Partners</text>
+    <text x="60" y="208" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#EF9A9A">Last order: 45 days ago</text>
+    <text x="60" y="224" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#90CAF9" opacity="0.7">Alert sent — no orders</text>
+  </g>
+
+  <!-- Branding -->
+  <text x="742" y="390" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff" opacity="0.4" text-anchor="end">by Xpedyt · LGPL-3</text>
+</svg>

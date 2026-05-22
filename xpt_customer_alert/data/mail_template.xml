@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="mail_template_inactivity_report" name="Customer Inactivity Report Email">
+        <div style="font-family: Arial, sans-serif; font-size: 14px; color: #333;">
+            <h2 style="color: #875A7B;">
+                Customer Inactivity Report –
+                <t t-esc="report_date"/>
+            </h2>
+
+            <t t-set="critical_rows" t-value="[p for p in partners_data if p['level'] == 2]"/>
+            <t t-set="warning_rows"  t-value="[p for p in partners_data if p['level'] == 1]"/>
+
+            <t t-if="critical_rows">
+                <h3 style="color: #dc3545;">Critical — no order for more than <t t-esc="critical_days"/> days</h3>
+                <table style="border-collapse: collapse; width: 100%;">
+                    <tr style="background-color: #dc3545; color: white;">
+                        <th style="padding: 8px; text-align: left;">Partner</th>
+                        <th style="padding: 8px; text-align: left;">Last Order</th>
+                        <th style="padding: 8px; text-align: right;">Days Inactive</th>
+                    </tr>
+                    <t t-foreach="critical_rows" t-as="row">
+                        <tr style="border-bottom: 1px solid #ddd;">
+                            <td style="padding: 8px;"><t t-esc="row['name']"/></td>
+                            <td style="padding: 8px;"><t t-esc="row['last_sale_date']"/></td>
+                            <td style="padding: 8px; text-align: right;"><t t-esc="row['days_inactive']"/></td>
+                        </tr>
+                    </t>
+                </table>
+            </t>
+
+            <t t-if="warning_rows">
+                <h3 style="color: #fd7e14; margin-top: 24px;">Warning — no order for more than <t t-esc="warning_days"/> days</h3>
+                <table style="border-collapse: collapse; width: 100%;">
+                    <tr style="background-color: #fd7e14; color: white;">
+                        <th style="padding: 8px; text-align: left;">Partner</th>
+                        <th style="padding: 8px; text-align: left;">Last Order</th>
+                        <th style="padding: 8px; text-align: right;">Days Inactive</th>
+                    </tr>
+                    <t t-foreach="warning_rows" t-as="row">
+                        <tr style="border-bottom: 1px solid #ddd;">
+                            <td style="padding: 8px;"><t t-esc="row['name']"/></td>
+                            <td style="padding: 8px;"><t t-esc="row['last_sale_date']"/></td>
+                            <td style="padding: 8px; text-align: right;"><t t-esc="row['days_inactive']"/></td>
+                        </tr>
+                    </t>
+                </table>
+            </t>
+        </div>
+    </template>
+</odoo>

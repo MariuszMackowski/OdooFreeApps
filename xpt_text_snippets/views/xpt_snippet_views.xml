@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- List view -->
+    <record id="xpt_snippet_view_list" model="ir.ui.view">
+        <field name="name">xpt.snippet.list</field>
+        <field name="model">xpt.snippet</field>
+        <field name="arch" type="xml">
+            <list string="Text Snippets" editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="shortcut"/>
+                <field name="user_id" optional="show"/>
+                <field name="body" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Form view -->
+    <record id="xpt_snippet_view_form" model="ir.ui.view">
+        <field name="name">xpt.snippet.form</field>
+        <field name="model">xpt.snippet</field>
+        <field name="arch" type="xml">
+            <form string="Text Snippet">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="shortcut" placeholder="e.g. conf, thanks, invoice"/>
+                            <field name="sequence"/>
+                        </group>
+                        <group>
+                            <field name="user_id"
+                                   groups="base.group_system"
+                                   help="Leave empty to make this snippet available to all users."/>
+                        </group>
+                    </group>
+                    <field name="body" widget="text" placeholder="Snippet content..."/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Search view -->
+    <record id="xpt_snippet_view_search" model="ir.ui.view">
+        <field name="name">xpt.snippet.search</field>
+        <field name="model">xpt.snippet</field>
+        <field name="arch" type="xml">
+            <search string="Text Snippets">
+                <field name="name"/>
+                <field name="shortcut"/>
+                <filter name="filter_global" string="Global" domain="[('user_id', '=', False)]"/>
+                <filter name="filter_mine" string="Mine" domain="[('user_id', '=', uid)]"/>
+                <separator/>
+                <filter name="filter_archived" string="Archived" domain="[('active', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="xpt_snippet_action" model="ir.actions.act_window">
+        <field name="name">Text Snippets</field>
+        <field name="res_model">xpt.snippet</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_filter_mine': 1}</field>
+    </record>
+
+    <!-- Menu under Settings > Technical -->
+    <menuitem
+        id="xpt_snippet_menu"
+        name="Text Snippets"
+        parent="base.menu_administration"
+        action="xpt_snippet_action"
+        sequence="50"
+    />
+</odoo>

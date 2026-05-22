@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates>
+    <t t-name="xpt_sticky_notes.StickyNoteTray">
+        <div t-ref="root" class="xpt-sticky-note-tray o_mail_systray_item">
+            <button
+                t-attf-class="xpt-tray-btn#{!isActive ? ' disabled' : ''}#{state.open ? ' active' : ''}"
+                title="Sticky Notes"
+                t-on-click="toggle"
+            >
+                <i class="xpt-tray-pin-icon fa fa-thumb-tack"/>
+            </button>
+
+            <div t-if="state.open" class="xpt-tray-dropdown">
+                <textarea
+                    class="xpt-tray-new-body"
+                    placeholder="Type your note..."
+                    t-model="state.newBody"
+                />
+                <div class="xpt-tray-colors">
+                    <t t-foreach="['yellow','green','red','blue','orange']" t-as="c" t-key="c">
+                        <button
+                            t-attf-class="xpt-color-swatch xpt-color-swatch--#{c}#{state.newColor === c ? ' active' : ''}"
+                            t-on-click="() => { state.newColor = c; }"
+                        />
+                    </t>
+                </div>
+                <div class="xpt-tray-form-actions">
+                    <button class="btn btn-sm btn-primary" t-on-click="saveNote">Save</button>
+                    <button class="btn btn-sm btn-secondary" t-on-click="toggle">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>
